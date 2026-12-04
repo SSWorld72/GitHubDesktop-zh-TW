@@ -1,5 +1,7 @@
 ﻿# GitHub Desktop 繁體中文化
 
+Unofficial Traditional Chinese (Taiwan) translation for GitHub Desktop on Windows.
+
 把 GitHub Desktop（Windows 版）的介面翻譯成繁體中文（台灣）。非官方翻譯，與 GitHub 無關。
 
 - 目前版本：GitHub Desktop 3.7.1，翻譯版本 v1.0.3.2。
